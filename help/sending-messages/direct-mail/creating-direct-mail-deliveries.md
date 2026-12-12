@@ -37,4 +37,4 @@ ht-degree: 100%
 
 Erfahren Sie, wie [!UICONTROL Briefpost] in [!UICONTROL Adobe Campaign] funktioniert und wie Sie einen [!UICONTROL Briefpost-Versand] erstellen, formatieren und ausführen.
 
->[!VIDEO](https://video.tv.adobe.com/v/21377?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509844?captions=ger&quality=12&learn=on){transcript=true}
